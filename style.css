@@ -57,10 +57,10 @@ a{color:inherit}
 .scene .layer{transition:transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .stars{opacity:var(--stars)}
 :root[data-theme=dark] .stars{opacity:1}:root[data-theme=light] .stars{opacity:0}
-.hero-copy{padding:120px max(5vw,16px) 0;max-width:min(680px,100%);color:var(--ink)}
+.hero-copy{padding:120px max(5vw,16px) 0;max-width:min(1040px,100%);color:var(--ink)}
 .kicker{font-weight:700;font-size:15px;display:inline-block;padding:6px 14px;border-radius:999px;background:color-mix(in srgb,var(--paper) 70%,transparent)}
-.title{font-size:clamp(64px,13vw,168px);font-weight:800;letter-spacing:-.03em;margin:14px 0 18px;display:flex}
-.title span{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1.2) both}
+.title{font-size:clamp(42px,11vw,136px);font-weight:800;letter-spacing:-.03em;margin:14px 0 18px;display:flex}
+.title span{flex:none;display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1.2) both}
 .title span:nth-child(odd){color:var(--ink)}
 .lede{font-size:clamp(17px,1.6vw,20px);max-width:36ch;font-weight:500}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
