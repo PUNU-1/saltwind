@@ -87,12 +87,12 @@ a{color:inherit}
 
 /* crew */
 .crew{background:var(--band2);color:var(--band2ink);padding-inline:0}
-.crew .wrap{padding-inline:max(5vw,16px)}
+.crew .wrap{padding-inline:max(5vw,16px);max-width:calc(1240px + 2 * max(5vw,16px))}
 .head-row{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .arrows{display:flex;gap:10px}
 .arrow{width:52px;height:52px;border-radius:50%;border:2px solid var(--band2ink);background:transparent;color:var(--band2ink);font-size:22px;cursor:pointer;transition:background .2s,color .2s}
 .arrow:hover{background:var(--band2ink);color:var(--band2)}
-.cards{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(5vw,16px) 8px;scrollbar-width:none}
+.cards{--pad:max(5vw,16px,calc((100% - 1240px) / 2));display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px var(--pad) 8px;scroll-padding-inline:var(--pad);scrollbar-width:none}
 .cards::-webkit-scrollbar{display:none}
 .card{flex:0 0 min(300px,78vw);scroll-snap-align:start;border-radius:28px;padding:20px;background:#ffffff0f;box-shadow:inset 0 0 0 1px #ffffff1f;transition:transform .3s}
 .card:hover{transform:translateY(-6px)}
